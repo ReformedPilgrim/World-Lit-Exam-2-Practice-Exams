@@ -232,6 +232,8 @@ dl.facts dd{margin:0;font-variant-numeric:tabular-nums}
 .ring .big small{display:block;font-size:14px;margin-top:2px}
 .rev{border-left-width:6px}
 
+/* review override */
+.qh-r{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
 /* one question at a time */
 .qn{color:var(--muted)}
 .qn:not(.ans){border-style:dashed}
@@ -271,7 +273,7 @@ dl.facts dd{margin:0;font-variant-numeric:tabular-nums}
 const S=(sec,p,t,b,d,tier,o)=>Object.assign({sec,p,t,b:b.map(a=>({a})),d,tier},o||{});
 const QS=[
 /* ---------- VIRGIL ---------- */
-S('Virgil','What are the dates of Virgil’s birth and death?',['Birth: _____ B.C.','Death: _____ B.C.'],[['70'],['19']],[['70','8'],['65','19'],['59','17']],2),
+S('Virgil','What are the dates of Virgil’s birth and death?',['Birth: _____ B.C.','Death: _____ B.C.'],[['70'],['19']],[['70','8'],['65','19'],['59','17']],2,{dates:true}),
 S('Virgil','Name the two works that Virgil composed other than The Aeneid. ',['The _____. The _____.'],[['Bucolics','Eclogues'],['Georgics']],[['Metamorphoses','Fasti'],['Odes','Satires'],['Annals','Histories']],2,{g:[[0,1]]}),
 S('Virgil','Who commissioned Virgil to compose The Aeneid?',['_____ _____'],[['Caesar'],['Augustus']],[['Julius','Caesar'],['Marcus','Antonius'],['Gaius','Maecenas']],2,{joined:true}),
 S('Virgil','What are the reasons for this commission?',['To stimulate _____.','To _____ the Roman rule;','To justify the war against _____.'],[['patriotism'],['solidify','consolidate','strengthen','reinforce'],['Carthage']],[['religion','expand','Gaul'],['patriotism','overthrow','Carthage'],['pride','justify','Greece']],5),
@@ -288,7 +290,7 @@ S('Virgil','What is the name of the wars that took place between the Romans and 
 S('Virgil','As opposed to the value system of the Greeks that seek the individual good, what does the Roman value system seek? ',['The _____ good.'],[['collective','common','communal']],[['individual'],['divine'],['private']],3),
 S('Virgil','What Christian concept does this value resemble the most? (Hint: Romans 12:4ff.)',['The _____ of Christ.'],[['Body']],[['Blood'],['Kingdom'],['Bride']],3),
 /* ---------- OVID ---------- */
-S('Ovid','What are the dates of Ovid’s birth and death?',['Birth: _____ B.C.','Death: _____ A.D.'],[['43'],['17','18']],[['43','8'],['70','17'],['27','14']],2),
+S('Ovid','What are the dates of Ovid’s birth and death?',['Birth: _____ B.C.','Death: _____ A.D.'],[['43'],['17','18']],[['43','8'],['70','17'],['27','14']],2,{dates:true}),
 S('Ovid','What one word describes the time in which Ovid lived?',['The time of _____.'],[['peace','pax romana']],[['war'],['decline'],['plague']],3),
 S('Ovid','Ovid was known as the poet of what?',['The poet of _____.'],[['love']],[['war'],['nature'],['tragedy']],3),
 S('Ovid','Who is the major English writer that was heavily influenced by Ovid?',['_____.'],[['Shakespeare','William Shakespeare']],[['Dickens'],['Orwell'],['Austen']],2),
@@ -301,7 +303,7 @@ S('Ovid','In the Apollo and Daphne episode, love/passion (as symbolized in Cupid
 S('Ovid','How does the episode of Iphis and Ianthe depict gender identity?',['Gender identity is hyper-_____ (i.e., it resides not in the body but in the substance).'],[['natural']],[['physical'],['biological'],['cultural']],3,{mt:['Gender identity is hyper-_____.']}),
 S('Ovid','What kind of contemporary mythology is reflected in the episode of Pygmalion?',['_____.'],[['Cyborg','cyborgs']],[['Vampire'],['Zombie'],['Alien']],3),
 /* ---------- AUGUSTINE ---------- */
-S('Augustine','What are the dates of Augustine’s birth and death?',['Birth: _____ A.D.','Death: _____ A.D.'],[['354','345'],['430']],[['384','430'],['354','410'],['313','397']],2,{note:'The answer key lists 345 for the birth year. Augustine was born in 354, so this page counts either one as correct.'}),
+S('Augustine','What are the dates of Augustine’s birth and death?',['Birth: _____ A.D.','Death: _____ A.D.'],[['354'],['430']],[['384','430'],['354','410'],['313','397']],2,{dates:true}),
 S('Augustine','What was the condition of the Roman Empire during Augustine’s time?',['_____.'],[['Waning','declining','in decline','decline','falling','collapsing']],[['Flourishing'],['Expanding'],['Unified']],3),
 S('Augustine','What did Augustine study and teach?',['_____.'],[['Rhetoric']],[['Law'],['Medicine'],['Mathematics']],3),
 S('Augustine','What kind of doctrine did Manichaeism teach?',['A _____ worldview.','_____.'],[['dualistic','dualist','dual'],['Extreme asceticism','asceticism','ascetic']],[['monistic','Extreme asceticism'],['dualistic','Extreme hedonism'],['polytheistic','Strict ritualism']],4),
@@ -318,7 +320,7 @@ S('Augustine','What was the condition of Augustine’s soul just before his conv
 S('Augustine','What was the direct instrument of Augustine’s conversion?',['The _____.'],[['Scriptures','Scripture','Bible','Holy Scriptures']],[['Sermons'],['Philosophers'],['Vision']],3),
 S('Augustine','What was the indirect instrument of Augustine’s conversion?',['The voice of _____ saying, "Take and _____."'],[['a child','child','the child'],['read']],[['an angel','read'],['a child','pray'],['a priest','eat']],4),
 /* ---------- DANTE ---------- */
-S('Dante','What are the dates of Dante’s birth and death?',['Birth: _____ A.D.','Death: _____ A.D.'],[['1265'],['1321']],[['1256','1321'],['1265','1374'],['1304','1374']],2),
+S('Dante','What are the dates of Dante’s birth and death?',['Birth: _____ A.D.','Death: _____ A.D.'],[['1265'],['1321']],[['1256','1321'],['1265','1374'],['1304','1374']],2,{dates:true}),
 S('Dante','The Divine Comedy can be said to be the most complete expression of what in the medieval era?',['Theological, _____, philosophical, and _____ thought.'],[['political'],['scientific']],[['artistic','economic'],['musical','military'],['historical','mathematical']],4,{g:[[0,1]]}),
 S('Dante','Give the two reasons The Divine Comedy is called “comedy.”',['It has a _____ ending.','It uses a variety of _____.'],[['happy'],['stylistic conventions','styles','literary styles','stylistic devices','conventions']],[['tragic','stylistic conventions'],['happy','languages'],['comic','meters']],4),
 S('Dante','What is the key number in understanding The Divine Comedy?',['_____'],[['3','three']],[['7'],['10'],['12']],2),
@@ -343,12 +345,14 @@ const EXAMS=[
  {n:2,name:'Dates and Names',tier:2,desc:'Years and names become fill-in. Everything else stays multiple choice.'},
  {n:3,name:'Key Terms',tier:3,desc:'Adds one-word key terms to the fill-in questions.'},
  {n:4,name:'Concepts',tier:4,desc:'Adds two-part and phrase answers. Only the eight longest questions stay multiple choice.'},
- {n:5,name:'Full Recall',tier:5,desc:'Every blank is fill-in. No answer choices at all.'}
+ {n:5,name:'Full Recall',tier:5,desc:'Every blank is fill-in. No answer choices at all.'},
+ {n:6,name:'Dates Only',tier:2,bonus:true,desc:'A short bonus quiz with just the birth and death dates of Virgil, Ovid, Augustine and Dante. Every date is fill-in.'}
 ];
 /* prepare: ids and prefixes (letters typed right before a blank, such as the E in E_____) */
 QS.forEach((q,i)=>{q.id=i+1;let k=0;q.t.forEach(line=>{const sg=line.split('_____');for(let j=0;j<sg.length-1;j++){const m=sg[j].match(/[A-Za-z]+-?$/);q.b[k].pre=m?m[0]:'';k++}})});
-EXAMS.forEach(e=>{e.fill=QS.filter(q=>q.tier<=e.tier).length;e.mc=QS.length-e.fill});
 const isFill=(q,ex)=>q.tier<=ex.tier;
+EXAMS.forEach(e=>{e.qs=e.bonus?QS.filter(q=>q.dates):QS;e.fill=e.qs.filter(q=>isFill(q,e)).length;e.mc=e.qs.length-e.fill;
+  e.title=e.bonus?'Bonus quiz: '+e.name:'Exam '+e.n+': '+e.name;e.label=e.bonus?'Bonus: '+e.name:e.n+'. '+e.name});
 
 /* ============================ GRADING ============================ */
 const norm=s=>String(s==null?'':s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').trim().replace(/^(the|a|an)\s+/,'').replace(/[^a-z0-9]/g,'');
@@ -392,41 +396,43 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
 const best=n=>{const a=state.attempts[n]||[];return a.length?Math.max(...a.map(x=>x.pct)):null};
 let view={name:'home'};   // home | detail | take | results
 let run=null, timerId=null, saveT=null;
+const LIST=()=>EXAMS[run.n-1].qs;      // the questions in the exam being taken
+const posOf=q=>LIST().indexOf(q)+1;    // 1-based position within that exam
 
 /* ============================ VIEWS ============================ */
 const root=document.getElementById('root');
 function rail(){
   return `<aside class="rail"><a class="brand" href="#home"><span class="brand-t">World Literature I</span><span class="brand-s">Exam #2 practice</span></a>
   <nav aria-label="Exams"><a href="#home" class="${view.name==='home'?'on':''}">All exams</a>
-  ${EXAMS.map(e=>{const b=best(e.n);const on=view.exam===e.n&&view.name!=='home';return `<a href="#exam-${e.n}" class="${on?'on':''}"><span>${e.n}. ${esc(e.name)}</span>${b!==null?`<span class="pill ${b>=90?'done':''}">${b}%</span>`:''}</a>`}).join('')}</nav></aside>`
+  ${EXAMS.map(e=>{const b=best(e.n);const on=view.exam===e.n&&view.name!=='home';return `<a href="#exam-${e.n}" class="${on?'on':''}"><span>${esc(e.label)}</span>${b!==null?`<span class="pill ${b>=90?'done':''}">${b}%</span>`:''}</a>`}).join('')}</nav></aside>`
 }
 function shell(inner){root.innerHTML=`<div class="app">${rail()}<main class="main"><div class="wrap">${inner}</div></main></div>`}
 
 function homeView(){
   shell(`<section class="hero"><div class="crumbs">World Literature I</div>
   <h1>Exam #2 Practice</h1>
-  <p>Five exams, each with the same ${QS.length} questions. Every exam takes away more answer choices than the last, until every blank is yours to fill.</p>
+  <p>Five exams, each with the same ${QS.length} questions. Every exam takes away more answer choices than the last, until every blank is yours to fill. There is also a short bonus quiz on the dates alone.</p>
   <div class="authors">${SECTIONS.map(s=>`<span class="au s-${s}"><i></i>${s} · ${QS.filter(q=>q.sec===s).length}</span>`).join('')}</div></section>
-  <div class="card list">${EXAMS.map(e=>{const b=best(e.n),n=(state.attempts[e.n]||[]).length,rs=state.progress[e.n];
-    return `<div class="row"><div class="rn" style="--p:${Math.round(e.fill/QS.length*360)}deg" role="img" aria-label="${Math.round(e.fill/QS.length*100)}% fill-in"><span>${e.n}</span></div><div><h3><a href="#exam-${e.n}">Exam ${e.n}: ${esc(e.name)}</a></h3>
-    <div class="meta">${QS.length} questions · ${QS.length} pts</div>
-    <div class="ladder"><span>${e.fill} fill-in (${Math.round(e.fill/QS.length*100)}%) · ${e.mc} multiple choice</span></div></div>
+  <div class="card list">${EXAMS.map(e=>{const b=best(e.n),n=(state.attempts[e.n]||[]).length,rs=state.progress[e.n],T=e.qs.length;
+    return `<div class="row"><div class="rn" style="--p:${Math.round(e.fill/T*360)}deg" role="img" aria-label="${Math.round(e.fill/T*100)}% fill-in"><span>${e.bonus?'★':e.n}</span></div><div><h3><a href="#exam-${e.n}">${esc(e.title)}</a></h3>
+    <div class="meta">${T} questions · ${T} pts</div>
+    <div class="ladder"><span>${e.fill} fill-in (${Math.round(e.fill/T*100)}%) · ${e.mc} multiple choice</span></div></div>
     <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">${b!==null?`<span class="score-tag ${b>=90?'hi':''}">Best ${b}%</span>`:''}${rs?`<span class="score-tag">In progress</span>`:''}<a class="btn ${rs?'':'pri'}" href="#exam-${e.n}">${rs?'Resume':n?'Open':'Start'}</a></div></div>`}).join('')}</div>`)
 }
 
 function detailView(n){
-  const e=EXAMS[n-1],att=state.attempts[n]||[],rs=state.progress[n];
-  shell(`<div class="crumbs"><a href="#home">All exams</a> / Exam ${n}</div>
-  <h1 class="page-h">Exam ${n}: ${esc(e.name)}</h1>
+  const e=EXAMS[n-1],att=state.attempts[n]||[],rs=state.progress[n],T=e.qs.length,w=e.bonus?'quiz':'exam';
+  shell(`<div class="crumbs"><a href="#home">All exams</a> / ${esc(e.title)}</div>
+  <h1 class="page-h">${esc(e.title)}</h1>
   <p class="lede">${esc(e.desc)}</p>
   <div class="card detail">
     <h2>Instructions</h2>
-    <p style="margin:0">Answer every question. Multiple choice questions have one correct answer. Fill-in questions keep the blanks from the original exam: type the missing word, name or year into each blank. Spelling is checked loosely, capital letters and punctuation do not matter, and where a blank starts with letters, you can type just the rest of the word or the whole word. Questions with several blanks give partial credit.</p>
+    <p style="margin:0">Answer every question. Multiple choice questions have one correct answer. Fill-in questions keep the blanks from the original exam: type the missing word, name or year into each blank. Spelling is checked loosely, capital letters and punctuation do not matter, and where a blank starts with letters, you can type just the rest of the word or the whole word. Questions with several blanks give partial credit. After you submit, you can mark any missed question as correct in the review if the grader got it wrong.</p>
     <h2>Details</h2>
-    <dl class="facts"><dt>Questions</dt><dd>${QS.length} (${e.fill} fill-in, ${e.mc} multiple choice)</dd><dt>Points</dt><dd>${QS.length}</dd><dt>Time limit</dt><dd>None, your time is recorded</dd><dt>Attempts</dt><dd>Unlimited, ${att.length} so far</dd><dt>Best score</dt><dd>${best(n)!==null?best(n)+'%':'Not attempted'}</dd></dl>
-    ${rs?`<p class="callout">You have an unfinished attempt with ${Object.keys(rs.answers).length} of ${QS.length} questions touched. Resume to pick up where you left off.</p>`:''}
-    <div class="actions"><button class="btn pri" data-act="start" data-n="${n}">${rs?'Resume exam':att.length?'Take the exam again':'Take the exam'}</button>${rs?`<button class="btn" data-act="restart" data-n="${n}">Discard and start over</button>`:''}${att.length?`<button class="btn" data-act="review" data-n="${n}">Review latest attempt</button>`:''}</div>
-    ${att.length?`<h2>Attempts</h2><div class="scroll-x"><table class="tbl"><thead><tr><th>#</th><th>Date</th><th>Time</th><th>Score</th></tr></thead><tbody>${att.slice().reverse().map((a,i)=>`<tr><td>${att.length-i}</td><td>${fmtDate(a.date)}</td><td>${fmtTime(a.time)}</td><td>${num(a.score)} / ${QS.length} (${a.pct}%)</td></tr>`).join('')}</tbody></table></div>`:''}
+    <dl class="facts"><dt>Questions</dt><dd>${T} (${e.fill} fill-in, ${e.mc} multiple choice)</dd><dt>Points</dt><dd>${T}</dd><dt>Time limit</dt><dd>None, your time is recorded</dd><dt>Attempts</dt><dd>Unlimited, ${att.length} so far</dd><dt>Best score</dt><dd>${best(n)!==null?best(n)+'%':'Not attempted'}</dd></dl>
+    ${rs?`<p class="callout">You have an unfinished attempt with ${Object.keys(rs.answers).length} of ${T} questions touched. Resume to pick up where you left off.</p>`:''}
+    <div class="actions"><button class="btn pri" data-act="start" data-n="${n}">${rs?'Resume '+w:att.length?'Take the '+w+' again':'Take the '+w}</button>${rs?`<button class="btn" data-act="restart" data-n="${n}">Discard and start over</button>`:''}${att.length?`<button class="btn" data-act="review" data-n="${n}">Review latest attempt</button>`:''}</div>
+    ${att.length?`<h2>Attempts</h2><div class="scroll-x"><table class="tbl"><thead><tr><th>#</th><th>Date</th><th>Time</th><th>Score</th></tr></thead><tbody>${att.slice().reverse().map((a,i)=>`<tr><td>${att.length-i}</td><td>${fmtDate(a.date)}</td><td>${fmtTime(a.time)}</td><td>${num(a.score)} / ${T} (${a.pct}%)</td></tr>`).join('')}</tbody></table></div>`:''}
   </div>`)
 }
 
@@ -446,89 +452,95 @@ function mcHTML(q,order,chosen,review){
 
 /* ----- take ----- */
 function newRun(n){
-  const order={};QS.forEach(q=>{if(!isFill(q,EXAMS[n-1]))order[q.id]=shuffle([0,1,2,3])});
+  const order={};EXAMS[n-1].qs.forEach(q=>{if(!isFill(q,EXAMS[n-1]))order[q.id]=shuffle([0,1,2,3])});
   return{n,answers:{},flags:{},order,base:0,t0:Date.now()}
 }
 function startExam(n,fresh){
   if(fresh)delete state.progress[n];
   const p=state.progress[n];
   run=p?Object.assign({},p,{n,t0:Date.now()}):newRun(n);
-  run.cur=Math.min(QS.length,Math.max(1,run.cur||1));
+  run.cur=Math.min(LIST().length,Math.max(1,run.cur||1));
   view={name:'take',exam:n};renderTake();window.scrollTo(0,0)
 }
 const elapsed=()=>run.base+(Date.now()-run.t0);
 function persist(){if(!run)return;run.base=elapsed();run.t0=Date.now();state.progress[run.n]={answers:run.answers,flags:run.flags,order:run.order,base:run.base,cur:run.cur};save()}
 const answeredQ=q=>{const a=run.answers[q.id];return isFill(q,EXAMS[run.n-1])?Array.isArray(a)&&a.some(x=>(x||'').trim()):typeof a==='number'}
-function navHTML(){return `<div class="qnav">${QS.map(q=>`<button type="button" class="qn" data-nav="${q.id}">${q.id}</button>`).join('')}</div>`}
+function navHTML(){return `<div class="qnav">${LIST().map((q,i)=>`<button type="button" class="qn" data-nav="${i+1}">${i+1}</button>`).join('')}</div>`}
 const legend=`<div class="legend"><span><i class="lg ans"></i>Answered</span><span><i class="lg"></i>Not answered</span><span><i class="lg flag"></i>Flagged for review</span><span><i class="lg cur"></i>Current question</span></div>`;
-function questionHTML(q){
-  const fill=isFill(q,EXAMS[run.n-1]),a=run.answers[q.id],last=q.id===QS.length;
+function questionHTML(pos){
+  const L=LIST(),q=L[pos-1],fill=isFill(q,EXAMS[run.n-1]),a=run.answers[q.id],last=pos===L.length;
   return `<div class="part s-${q.sec}">${esc(SECTION_TITLE[q.sec])}</div>
-  <section class="card q s-${q.sec}" id="q-${q.id}" aria-labelledby="qt-${q.id}"><div class="qh"><div><b id="qt-${q.id}">Question ${q.id}</b><span class="pts">1 pt</span></div><button type="button" class="flagbtn ${run.flags[q.id]?'on':''}" data-flag="${q.id}" aria-pressed="${!!run.flags[q.id]}">${run.flags[q.id]?'⚑ Flagged':'⚐ Flag'}</button></div>
+  <section class="card q s-${q.sec}" id="q-${q.id}" aria-labelledby="qt-${q.id}"><div class="qh"><div><b id="qt-${q.id}">Question ${pos}</b><span class="pts">1 pt</span></div><button type="button" class="flagbtn ${run.flags[q.id]?'on':''}" data-flag="${q.id}" aria-pressed="${!!run.flags[q.id]}">${run.flags[q.id]?'⚑ Flagged':'⚐ Flag'}</button></div>
   <div class="qb"><p class="stem">${esc(q.p)}</p>${fill?inputsHTML(q,Array.isArray(a)?a:[],null,false):mcHTML(q,run.order[q.id],a,false)}</div></section>
-  <div class="pager"><button type="button" class="btn" data-step="-1"${q.id===1?' disabled':''}>← Previous</button><span class="xstat">Question ${q.id} of ${QS.length}</span>${last?`<button type="button" class="btn pri" data-act="submit">Submit exam</button>`:`<button type="button" class="btn pri" data-step="1">Next →</button>`}</div>`
+  <div class="pager"><button type="button" class="btn" data-step="-1"${pos===1?' disabled':''}>← Previous</button><span class="xstat">Question ${pos} of ${L.length}</span>${last?`<button type="button" class="btn pri" data-act="submit">Submit ${EXAMS[run.n-1].bonus?'quiz':'exam'}</button>`:`<button type="button" class="btn pri" data-step="1">Next →</button>`}</div>`
 }
-function showQ(id){
-  id=Math.min(QS.length,Math.max(1,id));run.cur=id;
-  document.getElementById('qarea').innerHTML=questionHTML(QS[id-1]);
+function showQ(pos){
+  pos=Math.min(LIST().length,Math.max(1,pos));run.cur=pos;
+  document.getElementById('qarea').innerHTML=questionHTML(pos);
   refreshStatus();clearTimeout(saveT);saveT=setTimeout(persist,400);
   window.scrollTo(0,0);
   const f=document.querySelector('#qarea .blank');if(f&&window.matchMedia('(pointer:fine)').matches)f.focus({preventScroll:true})
 }
 function renderTake(){
-  const e=EXAMS[run.n-1];
-  shell(`<div class="xbar"><h2>Exam ${run.n}: ${esc(e.name)}</h2><span class="xstat">Time <b id="timer">0:00</b></span><span class="xstat"><b id="cnt">0</b> of ${QS.length} answered</span><span class="xstat"><b id="flc">0</b> flagged</span><button class="btn pri" data-act="submit">Submit exam</button><div class="prog" aria-hidden="true"><i id="progfill"></i></div></div>
+  const e=EXAMS[run.n-1],T=LIST().length;
+  shell(`<div class="xbar"><h2>${esc(e.title)}</h2><span class="xstat">Time <b id="timer">0:00</b></span><span class="xstat"><b id="cnt">0</b> of ${T} answered</span><span class="xstat"><b id="flc">0</b> flagged</span><button class="btn pri" data-act="submit">Submit ${e.bonus?'quiz':'exam'}</button><div class="prog" aria-hidden="true"><i id="progfill"></i></div></div>
   <div id="confirm" class="confirm" hidden></div>
   <details class="card mobnav"><summary>Question navigator</summary>${navHTML()}${legend}</details>
-  <div class="xgrid"><div id="qarea">${questionHTML(QS[run.cur-1])}</div>
+  <div class="xgrid"><div id="qarea">${questionHTML(run.cur)}</div>
   <aside class="card side" aria-label="Question navigator"><h3>Questions</h3>${navHTML()}${legend}</aside></div>`);
   refreshStatus();clearInterval(timerId);tick();timerId=setInterval(tick,1000);
   const f0=document.querySelector('#qarea .blank');if(f0&&window.matchMedia('(pointer:fine)').matches)f0.focus({preventScroll:true})
 }
 function tick(){const t=document.getElementById('timer');if(t&&run)t.textContent=fmtTime(elapsed())}
 function refreshStatus(){
-  document.querySelectorAll('.qn').forEach(b=>{const q=QS[b.dataset.nav-1],an=answeredQ(q),fl=!!run.flags[q.id],cu=q.id===run.cur;
+  const L=LIST();
+  document.querySelectorAll('.qn').forEach(b=>{const pos=+b.dataset.nav,q=L[pos-1],an=answeredQ(q),fl=!!run.flags[q.id],cu=pos===run.cur;
     b.classList.toggle('ans',an);b.classList.toggle('flag',fl);b.classList.toggle('cur',cu);
-    b.setAttribute('aria-label','Question '+q.id+': '+(an?'answered':'not answered')+(fl?', flagged':'')+(cu?', current':''));
+    b.setAttribute('aria-label','Question '+pos+': '+(an?'answered':'not answered')+(fl?', flagged':'')+(cu?', current':''));
     if(cu)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current')});
-  const fc=document.getElementById('flc');if(fc)fc.textContent=Object.keys(run.flags).filter(k=>run.flags[k]).length;
-  const done=QS.filter(answeredQ).length;
+  const fc=document.getElementById('flc');if(fc)fc.textContent=L.filter(q=>run.flags[q.id]).length;
+  const done=L.filter(answeredQ).length;
   const c=document.getElementById('cnt');if(c)c.textContent=done;
-  const pf=document.getElementById('progfill');if(pf)pf.style.width=(done/QS.length*100)+'%'
+  const pf=document.getElementById('progfill');if(pf)pf.style.width=(done/L.length*100)+'%'
 }
 function showConfirm(){
-  const un=QS.filter(q=>!answeredQ(q)),fl=Object.keys(run.flags).filter(k=>run.flags[k]).length;
+  const L=LIST(),un=L.filter(q=>!answeredQ(q)),fl=L.filter(q=>run.flags[q.id]).length;
   const el=document.getElementById('confirm');
-  el.innerHTML=`<p><b>Ready to submit?</b> ${un.length?`${un.length} question${un.length>1?'s are':' is'} unanswered${un.length<=12?' (number'+(un.length>1?'s':'')+' '+un.map(q=>q.id).join(', ')+')':''}.`:'Every question has an answer.'}${fl?` ${fl} flagged.`:''} You cannot change answers after submitting.</p>${un.length?`<button class="btn" data-goto="${un[0].id}">Go to first unanswered</button>`:''}<button class="btn" data-act="cancel">Keep working</button><button class="btn pri" data-act="confirm">Submit now</button>`;
+  el.innerHTML=`<p><b>Ready to submit?</b> ${un.length?`${un.length} question${un.length>1?'s are':' is'} unanswered${un.length<=12?' (number'+(un.length>1?'s':'')+' '+un.map(posOf).join(', ')+')':''}.`:'Every question has an answer.'}${fl?` ${fl} flagged.`:''} You can still mark a missed answer as correct in the review afterwards.</p>${un.length?`<button class="btn" data-goto="${posOf(un[0])}">Go to first unanswered</button>`:''}<button class="btn" data-act="cancel">Keep working</button><button class="btn pri" data-act="confirm">Submit now</button>`;
   el.hidden=false
 }
 function submit(){
-  clearInterval(timerId);const e=EXAMS[run.n-1],time=elapsed();
-  const res=QS.map(q=>gradeQ(q,e,run.answers[q.id]));
+  clearInterval(timerId);const e=EXAMS[run.n-1],L=e.qs,time=elapsed();
+  const res=L.map(q=>gradeQ(q,e,run.answers[q.id]));
   const score=res.reduce((s,r)=>s+r.pts,0);
-  const att={date:Date.now(),time,score:Math.round(score*100)/100,pct:pct(score,QS.length),answers:run.answers,order:run.order};
+  const att={date:Date.now(),time,score:Math.round(score*100)/100,pct:pct(score,L.length),answers:run.answers,order:run.order,overrides:{}};
   (state.attempts[run.n]=state.attempts[run.n]||[]).push(att);
   delete state.progress[run.n];save();
   const n=run.n;run=null;showResults(n,att)
 }
 
 /* ----- results ----- */
-function showResults(n,att,filter){
-  view={name:'results',exam:n,att,filter:filter||'all'};const e=EXAMS[n-1];
-  const res=QS.map(q=>gradeQ(q,e,att.answers[q.id]));
-  const secs=SECTIONS.map(s=>{const idx=QS.map((q,i)=>q.sec===s?i:-1).filter(i=>i>=0);return{s,got:idx.reduce((a,i)=>a+res[i].pts,0),max:idx.length}});
-  const right=res.filter(r=>r.pts===1).length,part=res.filter(r=>r.pts>0&&r.pts<1).length,wrong=res.length-right-part;
-  const show=QS.filter((q,i)=>view.filter==='all'||res[i].pts<1);
-  shell(`<div class="crumbs"><a href="#home">All exams</a> / <a href="#exam-${n}">Exam ${n}</a> / Results</div>
-  <h1 class="page-h">Exam ${n}: ${esc(e.name)} results</h1>
-  <div class="card sum"><div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap"><div class="ring" style="--p:${att.pct}" role="img" aria-label="${att.pct}% correct"><div><div class="big">${num(att.score)}<small>of ${QS.length}</small></div></div></div><div><div style="font:700 26px var(--font-head)">${att.pct}%</div><div class="meta" style="font-size:15px">${fmtTime(att.time)} taken</div><div class="meta">${right} correct, ${part} partial, ${wrong} incorrect</div></div></div>
+function showResults(n,att,filter,keep){
+  const y=window.scrollY;
+  view={name:'results',exam:n,att,filter:filter||'all'};const e=EXAMS[n-1],L=e.qs,T=L.length,ov=att.overrides||{};
+  const base=L.map(q=>gradeQ(q,e,att.answers[q.id]));
+  const res=base.map((r,i)=>ov[L[i].id]?Object.assign({},r,{pts:1,over:true}):r);
+  const score=res.reduce((s,r)=>s+r.pts,0);
+  att.score=Math.round(score*100)/100;att.pct=pct(score,T);save();   // keep stored score and best score in step with overrides
+  const secs=SECTIONS.map(s=>{const idx=L.map((q,i)=>q.sec===s?i:-1).filter(i=>i>=0);return{s,got:idx.reduce((a,i)=>a+res[i].pts,0),max:idx.length}}).filter(x=>x.max);
+  const right=res.filter(r=>r.pts===1).length,part=res.filter(r=>r.pts>0&&r.pts<1).length,wrong=T-right-part,ovn=res.filter(r=>r.over).length,missed=base.filter(r=>r.pts<1).length;
+  const idxs=L.map((q,i)=>i).filter(i=>view.filter==='all'||base[i].pts<1);
+  shell(`<div class="crumbs"><a href="#home">All exams</a> / <a href="#exam-${n}">${esc(e.title)}</a> / Results</div>
+  <h1 class="page-h">${esc(e.title)} results</h1>
+  <div class="card sum"><div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap"><div class="ring" style="--p:${att.pct}" role="img" aria-label="${att.pct}% correct"><div><div class="big">${num(att.score)}<small>of ${T}</small></div></div></div><div><div style="font:700 26px var(--font-head)">${att.pct}%</div><div class="meta" style="font-size:15px">${fmtTime(att.time)} taken</div><div class="meta">${right} correct, ${part} partial, ${wrong} incorrect</div>${ovn?`<div class="meta">${ovn} marked correct by you</div>`:''}</div></div>
   <div class="secs">${secs.map(x=>`<div class="sec"><span>${x.s}</span><div class="bar"><i style="width:${x.got/x.max*100}%"></i></div><span>${num(x.got)} / ${x.max}</span></div>`).join('')}</div></div>
-  <div class="actions"><button class="btn pri" data-act="start" data-n="${n}" data-fresh="1">Retake Exam ${n}</button>${n<5?`<a class="btn" href="#exam-${n+1}">Next: Exam ${n+1}, ${esc(EXAMS[n].name)}</a>`:''}<a class="btn" href="#home">All exams</a></div>
-  <div class="filters" role="group" aria-label="Filter review"><button class="chip ${view.filter==='all'?'on':''}" data-filter="all">All questions (${QS.length})</button><button class="chip ${view.filter==='miss'?'on':''}" data-filter="miss">Missed or partial (${wrong+part})</button></div>
-  ${show.length?show.map(q=>{const r=res[q.id-1],a=att.answers[q.id];const st=r.pts===1?'ok':r.pts>0?'part2':'bad';const lab=r.pts===1?'Correct':r.pts>0?'Partial':r.answered?'Incorrect':'Unanswered';
-    const body=r.fill?inputsHTML(q,Array.isArray(a)?a:[],r.blanks.map(b=>b?'ok':'bad'),true)+(r.pts<1?`<div class="key"><b>Correct answer</b><div>${esc(keyText(q))}</div></div>`:''):mcHTML(q,att.order[q.id]||[0,1,2,3],a,true);
-    return `<section class="card q rev ${st} s-${q.sec}"><div class="qh"><div><b>Question ${q.id}</b><span class="pts">${num(r.pts)} / 1 pts</span></div><span class="status ${st}">${lab}</span></div><div class="qb"><p class="stem">${esc(q.p)}</p>${body}${q.note?`<div class="note">${esc(q.note)}</div>`:''}</div></section>`}).join(''):`<div class="card detail">Nothing missed. Every question scored in full.</div>`}`);
-  window.scrollTo(0,0)
+  <div class="actions"><button class="btn pri" data-act="start" data-n="${n}" data-fresh="1">Retake ${e.bonus?'quiz':'Exam '+n}</button>${EXAMS[n]?`<a class="btn" href="#exam-${n+1}">Next: ${esc(EXAMS[n].title)}</a>`:''}<a class="btn" href="#home">All exams</a></div>
+  <div class="filters" role="group" aria-label="Filter review"><button class="chip ${view.filter==='all'?'on':''}" data-filter="all">All questions (${T})</button><button class="chip ${view.filter==='miss'?'on':''}" data-filter="miss">Missed or partial (${missed})</button></div>
+  ${idxs.length?idxs.map(i=>{const q=L[i],r=res[i],b0=base[i],a=att.answers[q.id];const st=r.pts===1?'ok':r.pts>0?'part2':'bad';const lab=r.over?'Marked correct':r.pts===1?'Correct':r.pts>0?'Partial':r.answered?'Incorrect':'Unanswered';
+    const body=r.fill?inputsHTML(q,Array.isArray(a)?a:[],r.blanks.map(b=>b?'ok':'bad'),true)+(b0.pts<1?`<div class="key"><b>Correct answer</b><div>${esc(keyText(q))}</div></div>`:''):mcHTML(q,att.order[q.id]||[0,1,2,3],a,true);
+    const ovBtn=b0.pts<1?`<button type="button" class="btn sm" data-ovr="${q.id}">${r.over?'Undo override':'Mark as correct'}</button>`:'';
+    return `<section class="card q rev ${st} s-${q.sec}"><div class="qh"><div><b>Question ${i+1}</b><span class="pts">${num(r.pts)} / 1 pts</span></div><div class="qh-r">${ovBtn}<span class="status ${st}">${lab}</span></div></div><div class="qb"><p class="stem">${esc(q.p)}</p>${body}</div></section>`}).join(''):`<div class="card detail">Nothing missed. Every question scored in full.</div>`}`);
+  if(keep)window.scrollTo(0,y);else window.scrollTo(0,0)
 }
 
 /* ============================ EVENTS ============================ */
@@ -546,11 +558,12 @@ root.addEventListener('change',ev=>{
 root.addEventListener('keydown',ev=>{
   if(ev.key==='Enter'&&ev.target.classList&&ev.target.classList.contains('blank')&&run){
     ev.preventDefault();const all=[...document.querySelectorAll('#qarea .blank')];const i=all.indexOf(ev.target);
-    if(all[i+1])all[i+1].focus();else if(run.cur<QS.length)showQ(run.cur+1)
+    if(all[i+1])all[i+1].focus();else if(run.cur<LIST().length)showQ(run.cur+1)
   }
 });
 root.addEventListener('click',ev=>{
-  const el=ev.target.closest('[data-act],[data-flag],[data-nav],[data-filter],[data-step],[data-goto]');if(!el||el.disabled)return;
+  const el=ev.target.closest('[data-act],[data-flag],[data-nav],[data-filter],[data-step],[data-goto],[data-ovr]');if(!el||el.disabled)return;
+  if(el.dataset.ovr&&view.name==='results'){const id=el.dataset.ovr,att=view.att;att.overrides=att.overrides||{};if(att.overrides[id])delete att.overrides[id];else att.overrides[id]=true;showResults(view.exam,att,view.filter,true);return}
   if(el.dataset.step&&run){showQ(run.cur+(+el.dataset.step));return}
   if(el.dataset.goto&&run){document.getElementById('confirm').hidden=true;showQ(+el.dataset.goto);return}
   if(el.dataset.flag&&run){const id=+el.dataset.flag;run.flags[id]=!run.flags[id];el.classList.toggle('on',run.flags[id]);el.setAttribute('aria-pressed',String(!!run.flags[id]));el.textContent=run.flags[id]?'⚑ Flagged':'⚐ Flag';refreshStatus();persist();return}
@@ -566,7 +579,7 @@ root.addEventListener('click',ev=>{
 });
 function route(){
   if(run){persist();clearInterval(timerId);run=null}
-  const h=location.hash.replace('#','');const m=h.match(/^exam-([1-5])$/);
+  const h=location.hash.replace('#','');const m=h.match(/^exam-([1-6])$/);
   if(m){view={name:'detail',exam:+m[1]};detailView(+m[1])}else{view={name:'home'};homeView()}
   window.scrollTo(0,0)
 }
