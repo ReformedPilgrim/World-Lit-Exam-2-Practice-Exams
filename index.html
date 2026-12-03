@@ -362,7 +362,7 @@ function matchBlank(input,bl){
   const cands=bl.a.concat(bl.pre?bl.a.map(x=>bl.pre+x):[]);
   const numeric=/^\d+$/.test(bl.a[0]);
   if(numeric){const d=String(input).replace(/\D/g,'');if(d&&bl.a.some(x=>x===d))return true}
-  return cands.some(c=>{const nc=norm(c);if(n===nc)return true;if(numeric||/^\d+$/.test(nc))return false;const tol=nc.length>=12?2:nc.length>=6?1:0;return tol>0&&lev(n,nc)<=tol})
+  return cands.some(c=>{const nc=norm(c);if(n===nc)return true;if(numeric||/^\d+$/.test(nc))return false;const tol=nc.length>=12?2:nc.length>=6?1:0;return tol>0&&!n.includes(nc)&&!nc.includes(n)&&lev(n,nc)<=tol})
 }
 function perms(a){if(a.length<=1)return[a.slice()];const r=[];a.forEach((x,i)=>perms(a.slice(0,i).concat(a.slice(i+1))).forEach(p=>r.push([x].concat(p))));return r}
 function gradeFill(q,ans){
